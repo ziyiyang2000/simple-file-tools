@@ -1,18 +1,23 @@
 # Simple File Tools
 
-A collection of simple Python scripts for common file operations.
+A small set of Python scripts for everyday file operations. No third-party dependencies.
 
-## Features
-- Batch rename files in a directory
+## Tools
 
-## Usage
+### Batch rename (`rename_files.py`)
+
+Add a prefix to every file in a directory.
+
 ```bash
 python rename_files.py /path/to/folder prefix_
 ```
 
-This will rename all files in the folder by adding the prefix.
+Files stay in place; only their names change (for example, `notes.txt` becomes `prefix_notes.txt`).
 
 ## Requirements
+
 - Python 3.6+
 
-Open source under MIT License.
+## License
+
+[MIT](LICENSE)
